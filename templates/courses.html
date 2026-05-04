@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse Courses - SkillBridge</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">SkillBridge</div>
+<div class="nav-links">
+<a href="{{ url_for('courses') }}" class="active">Browse</a>
+<a href="{{ url_for('profile') }}">Profile</a>
+<a href="{{ url_for('logout') }}" style="color: #e74c3c;">Logout</a>
+</div>
+</nav>
+
+<header class="hero-section" style="background: linear-gradient(135deg, #3498db, #2c3e50); padding: 40px 20px; text-align: center; color: white;">
+<h1>Our Courses</h1>
+<p>Start learning something new today</p>
+</header>
+
+<div class="container" style="padding: 40px 20px;">
+<div class="courses-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+
+<div class="course-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+<img src="https://via.placeholder.com/300x180/3498db/ffffff?text=Python+Course" alt="Python" style="width: 100%;">
+<div style="padding: 20px;">
+<h3>Python for Beginners</h3>
+<p style="color: #7f8c8d; font-size: 0.9rem;">Learn the basics of Python programming.</p>
+<div style="margin-top: 15px; display: flex; justify-content: space-between; align-items: center;">
+<span style="color: #2ecc71; font-weight: bold;">Free</span>
+<a href="{{ url_for('course_details', course_id=1) }}" style="background: #3498db; color: white; padding: 8px 15px; border-radius: 5px; text-decoration: none;">View Details</a>
+</div>
+</div>
+</div>
+
+<div class="course-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+<img src="https://via.placeholder.com/300x180/9b59b6/ffffff?text=Web+Design" alt="Web Design" style="width: 100%;">
+<div style="padding: 20px;">
+<h3>Web Design Basics</h3>
+<p style="color: #7f8c8d; font-size: 0.9rem;">Master HTML, CSS and layouts.</p>
+<div style="margin-top: 15px; display: flex; justify-content: space-between; align-items: center;">
+<span style="color: #2ecc71; font-weight: bold;">Free</span>
+<a href="{{ url_for('course_details', course_id=2) }}" style="background: #3498db; color: white; padding: 8px 15px; border-radius: 5px; text-decoration: none;">View Details</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Profile | EduRecommend</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<nav class="navbar">
+<a href="/" class="logo">EduRecommend</a>
+<ul class="nav-links">
+<li><a href="/courses">Courses</a></li>
+<li><a href="/recommendations">Recommendations</a></li>
+<li><a href="/profile" class="active">Profile</a></li>
+</ul>
+</nav>
+
+<div class="profile-container">
+<div class="profile-card">
+<div class="user-info-header" style="display: flex; align-items: center; gap: 20px;">
+<div style="width: 70px; height: 70px; background: #007bff; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold;">
+                   S
+</div>
+<div>
+<h2 style="margin: 0;">Sama</h2>
+<p style="color: #666; margin: 5px 0;">Student at Al-Ahliyya Amman University</p>
+</div>
+</div>
+
+<div class="stats-grid" style="margin-top: 30px;">
+<div class="stat-box">
+<span class="stat-number">15</span>
+<p>Courses Viewed</p>
+</div>
+<div class="stat-box">
+<span class="stat-number">8</span>
+<p>Skills Added</p>
+</div>
+<div class="stat-box">
+<span class="stat-number">2026</span>
+<p>Graduation Year</p>
+</div>
+</div>
+
+<div style="margin-top: 30px;">
+<h3>My Skills & Proficiency</h3>
+<div style="margin-top: 15px;">
+<div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #eee;">
+<span>Python</span>
+<span style="color: #007bff; font-weight: bold;">Advanced</span>
+</div>
+<div style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #eee;">
+<span>SQLAlchemy</span>
+<span style="color: #007bff; font-weight: bold;">Intermediate</span>
+</div>
+</div>
+</div>
+
+<div style="margin-top: 30px; display: flex; gap: 10px;">
+<button class="btn-primary" style="flex: 1;">Edit Profile</button>
+<button class="btn-primary" style="flex: 1; background: #6c757d;">Change Password</button>
+</div>
+</div>
+</div>
+</body>
+</html>

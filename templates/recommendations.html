@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personalized Recommendations | EduRecommend</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/courses.css') }}">
+</head>
+<body>
+<nav class="navbar">
+<a href="/" class="logo">EduRecommend</a>
+<ul class="nav-links">
+<li><a href="/courses">Courses</a></li>
+<li><a href="/recommendations" class="active">Recommendations</a></li>
+<li><a href="/profile">Profile</a></li>
+<li><a href="/logout">Logout</a></li>
+</ul>
+</nav>
+
+<header style="padding: 40px 5%; background: #fff; border-bottom: 1px solid #eee;">
+<h1>Recommendations for You</h1>
+<p style="color: #666; font-size: 1.1rem; margin-top: 10px;">
+           Hello <strong>Sama</strong>! Based on your interest in <strong>SQLAlchemy</strong> and <strong>Python</strong>, we found these courses for you.
+</p>
+</header>
+
+<main style="padding: 40px 5%;">
+<h2 style="margin-bottom: 25px;">Top Matches for Your Skills</h2>
+
+<div class="courses-container">
+<div class="course-card" style="position: relative;">
+<span class="recommendation-badge" style="background: #28a745; color: white; padding: 5px 12px; position: absolute; top: 15px; right: 15px; font-size: 12px; border-radius: 20px; font-weight: bold; z-index: 10;">
+                   Matches your Python skill
+</span>
+
+<div class="course-img-placeholder">Database Image</div>
+<div class="course-body">
+<h3 class="course-title">Advanced Backend Systems</h3>
+<p class="instructor-name">Instructor: Dr. Robert Fox</p>
+<p style="font-size: 0.9rem; color: #777; margin-bottom: 15px;">Learn how to scale your Python applications using advanced ORM techniques.</p>
+<div style="margin-bottom: 15px;">
+<span class="skill-tag">Python</span>
+<span class="skill-tag">SQLAlchemy</span>
+</div>
+<button class="btn-primary">View Details</button>
+</div>
+</div>
+
+<div class="course-card" style="position: relative;">
+<span class="recommendation-badge" style="background: #28a745; color: white; padding: 5px 12px; position: absolute; top: 15px; right: 15px; font-size: 12px; border-radius: 20px; font-weight: bold; z-index: 10;">
+                   Popular in Jordan
+</span>
+
+<div class="course-img-placeholder">Web Dev Image</div>
+<div class="course-body">
+<h3 class="course-title">Full-Stack Web Development</h3>
+<p class="instructor-name">Instructor: Eng. Layla Ahmed</p>
+<p style="font-size: 0.9rem; color: #777; margin-bottom: 15px;">A complete guide from HTML/CSS to Backend deployment.</p>
+<div style="margin-bottom: 15px;">
+<span class="skill-tag">Full Stack</span>
+<span class="skill-tag">Web</span>
+</div>
+<button class="btn-primary">View Details</button>
+</div>
+</div>
+</div>
+
+<div style="text-align: center; margin-top: 60px;">
+<p style="color: #888; margin-bottom: 15px;">Not what you were looking for?</p>
+<button class="btn-primary" style="width: auto; padding: 12px 40px; background: #6c757d;">Refresh Recommendations</button>
+</div>
+</main>
+</body>
+</html>

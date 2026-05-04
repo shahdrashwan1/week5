@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Details | EduRecommend</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/courses.css') }}">
+</head>
+<body>
+<nav class="navbar">
+<a href="/" class="logo">EduRecommend</a>
+<ul class="nav-links">
+<li><a href="/courses">Courses</a></li>
+<li><a href="/recommendations">Recommendations</a></li>
+<li><a href="/profile">Profile</a></li>
+<li><a href="/logout">Logout</a></li>
+</ul>
+</nav>
+
+<div class="profile-container">
+<div class="profile-card">
+<div style="border-bottom: 1px solid #eee; padding-bottom: 20px; margin-bottom: 20px;">
+<h1 style="color: #333; margin-bottom: 10px;">Mastering Backend Development</h1>
+<p style="color: #007bff; font-weight: bold; font-size: 1.1rem;">Instructor: Dr. Sarah Johnson</p>
+</div>
+
+<section style="margin-bottom: 30px;">
+<h3 style="margin-bottom: 15px;">Course Description</h3>
+<p style="line-height: 1.8; color: #555;">
+                   This comprehensive course dives deep into backend architecture. You will learn how to manage
+                   databases using SQLAlchemy, build robust APIs with Python, and understand the core principles
+                   of server-side logic. Perfect for students at Al-Ahliyya Amman University looking to excel in
+                   software engineering.
+</p>
+</section>
+
+<section style="margin-bottom: 30px;">
+<h3 style="margin-bottom: 15px;">Skill Requirements</h3>
+<div>
+<span class="skill-tag">Python</span>
+<span class="skill-tag">SQL</span>
+<span class="skill-tag">Databases</span>
+<span class="skill-tag">APIs</span>
+</div>
+</section>
+
+<div style="text-align: center;">
+<button class="btn-primary" style="width: 250px; padding: 15px; font-size: 1.1rem;">Enroll in Course</button>
+</div>
+</div>
+
+<div style="margin-top: 40px;">
+<h3 style="margin-bottom: 20px;">Related Recommendations</h3>
+<div class="courses-container" style="padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+<div class="course-card">
+<div class="course-body">
+<h4 class="course-title">Database Optimization</h4>
+<p class="instructor-name">Instructor: Mark Lee</p>
+<button class="btn-primary" style="padding: 8px; font-size: 0.9rem;">View Course</button>
+</div>
+</div>
+
+<div class="course-card">
+<div class="course-body">
+<h4 class="course-title">Advanced Python Patterns</h4>
+<p class="instructor-name">Instructor: Anna White</p>
+<button class="btn-primary" style="padding: 8px; font-size: 0.9rem;">View Course</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
